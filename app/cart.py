@@ -1,7 +1,7 @@
 """Cart totals for Okala orders. Prices are in toman."""
 
 FREE_DELIVERY_FROM = 500_000
-DELIVERY_FEE = 35_000
+DELIVERY_FEE = 40_000
 
 
 def subtotal(items: list[dict]) -> int:
